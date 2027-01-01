@@ -39,3 +39,13 @@ We welcome exploratory conversations with early-stage investors and teams workin
 [Contact ETERIVA on X](https://x.com/ETERIVAETRV). Reply to the pinned introduction with “Partnership” or “Investor inquiry” and a short, public description of your area of interest. Request a private conversation before sharing any confidential information.
 
 This page is for introductions only. No investment, deposits or token purchases are accepted here. ETRV is a Solana Devnet test token with no monetary value.
+
+
+## Release 1.3 — 1 January 2027
+
+- [Try Legacy Lab](https://eteriva-vault-81e47.viridhill1024.chatgpt.site/lab/index.html?lang=en): create a fictional note or small file, encrypt locally, export an ETV1 archive and test restoration. No wallet is needed.
+- [Technical whitepaper 2.0](WHITEPAPER.md), [litepaper](https://eteriva-vault-81e47.viridhill1024.chatgpt.site/litepaper.md), and [roadmap](https://eteriva-vault-81e47.viridhill1024.chatgpt.site/roadmap.html).
+- [X](https://x.com/ETERIVAETRV) and [Telegram](https://t.me/ETERIVAETRV) for progress reports.
+- Read-only Solana Devnet verification as of 1 January: finalized slot 539450508, test supply 1,000,000, six decimals, mint and freeze authorities disabled. See the whitepaper for limitations.
+
+Fictional data only. The pilot does not send real messages, hold assets or offer investment or token sales. This is not an independently audited service or a legal will.
